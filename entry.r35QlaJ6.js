@@ -1,0 +1,1 @@
+import{h as e}from"./chunks/search.FF6c8peM.js";e(window.__CLIENT_FILTERS__,window.__CLIENT_PARSED_URL__,window.__TOTAL_ELEMENTS__,window.__CLIENT_PAGE_INITIAL_PARAMS__);

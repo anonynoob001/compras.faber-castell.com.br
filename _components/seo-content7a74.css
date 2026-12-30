@@ -1,0 +1,9 @@
+.seo-content {--tw-bg-opacity: 1;background-color: rgb(var(--white) / var(--tw-bg-opacity));padding-top: 2rem;padding-bottom: 2rem
+}.seo-content-container {margin-left: auto;margin-right: auto;width: min(90%,80rem)
+}.content-expander {overflow-y: hidden
+}.seo-button-container {margin-top: 1rem;display: flex;width: 100%;align-items: center;justify-content: center
+}.seo-button {appearance: none;font-size: 0.875rem;line-height: 1.25rem;font-weight: 500;--tw-text-opacity: 1;color: rgb(var(--primary-default) / var(--tw-text-opacity))
+}.seo-button-icon {margin-left: 0.25rem;margin-top: 0.125rem;height: 1.25rem;width: 1.25rem;--tw-text-opacity: 1;color: rgb(var(--primary-default) / var(--tw-text-opacity))
+}@media (min-width: 1024px) {.seo-content {padding-top: 2.5rem;padding-bottom: 2.5rem
+    }
+}
